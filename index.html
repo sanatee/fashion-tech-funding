@@ -657,9 +657,16 @@ html:not(.js-scrolly) .market-graphic { position: static; }
 .author-box.no-img { grid-template-columns: 1fr; }
 
 /* Extra category tags, from the site palette */
-.tag--fashion { background: var(--fuchsia); color: #fff; }
-.tag--technology { background: var(--sky); color: var(--ink); }
-.tag--fashiontech { background: var(--lilac); color: var(--ink); }
+.tag--fashion { background: #FF9ECF; color: #000; }
+.header .tag--funding { background: #8EF0C4; color: #000; border-color: #8EF0C4; }
+.tag--technology { background: #8AE8EC; color: #000; }
+.tag--fashiontech { background: #CDB0FF; color: #000; }
+.header .tag--ai { background: #A9BCFF; color: #000; }
+/* Drop cap on the story's first paragraph */
+.container p.dropcap::first-letter {
+  float: left; font-family: var(--display); font-weight: 600; color: var(--fuchsia);
+  font-size: 4.6em; line-height: 0.82; padding: 6px 12px 0 0;
+}
 /* $870M number card, in the style of the $589M counter */
 .fti-num { padding: 8px 24px 12px; }
 .fti-num__card { max-width: 820px; margin: 0 auto; background: var(--pink-tint); padding: 30px 36px 18px; color: var(--fuchsia); }
@@ -708,7 +715,7 @@ html:not(.js-scrolly) .market-graphic { position: static; }
   </div>
 
   <div class="container">
-    <p>Operating at the intersection of the global technology industry projected to reach spending worth $5.6 trillion in 2026, according to Forrester, and the worldwide fashion market that is forecasted to reach $960.05 billion in revenue at the end of this year, as per Statista, is the fashion tech sector.</p>
+    <p class="dropcap">Operating at the intersection of the global technology industry projected to reach spending worth $5.6 trillion in 2026, according to Forrester, and the worldwide fashion market that is forecasted to reach $960.05 billion in revenue at the end of this year, as per Statista, is the fashion tech sector.</p>
 
     <p>Fashion technology or fashion tech is largely seen as a vertical within the massive technology industry and a sub-sector that lives inside the huge fashion realm, with the added feature of combining AI, software, technological innovations, and hardware to solve problems related to fashion search and discovery, online shopping, sizing and virtual try-on, and styling, to name a few. The Substack account, <a href="https://allthingsfashiontech.substack.com/" target="_blank" rel="noopener">All Things Fashion Tech</a>, which has come to be seen as one of the most trusted knowledge authorities on the space, categorizes the thousands of fashion tech companies that exist around the world into one of the following categories: shopping/commerce, resale, rental, virtual try-on/styling, circular fashion, luxury, SAAS, AI, innovative materials, and wearables.</p>
 
